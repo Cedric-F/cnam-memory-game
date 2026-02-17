@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Game</title>
+
+    <!-- FontAwesome CDN -->
+    <script src="https://kit.fontawesome.com/24542062cd.js" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="topbar__left">
+          <button id="shuffle" class="btn btn-primary" type="button" aria-label="Mélanger les cartes">
+            Reshuffle
+          </button>
+        </div>
+
+        <div class="topbar__center">
+          <div class="chip" aria-label="Timer">
+            <span class="chip__label">Temps</span>
+            <span class="chip__value" id="timer">00:00</span>
+          </div>
+
+          <div id="lives" aria-label="Score en vies">
+            <span class="life life--on">♥</span>
+            <span class="life life--on">♥</span>
+            <span class="life life--on">♥</span>
+          </div>
+        </div>
+
+        <div class="topbar__right">
+          <label class="field">
+            <span class="field__label">Mode</span>
+            <select class="select" id="mode">
+              <option value="easy">Simple</option>
+              <option value="medium">Pas simple</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field__label">Countdown</span>
+            <input type="checkbox" class="box" id="countdown"/>
+          </label>
+        </div>
+      </header>
+      
+      <main class="board-wrap">
+        <section class="board" aria-label="Grille de cartes">
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-moon"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-cloud"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-bolt"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-sun"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-leaf"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-leaf"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-moon"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-star"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-cloud"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-snowflake"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-snowflake"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-heart"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-sun"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-bolt"></i></div>
+            </div>
+          </div>
+          <div class="card is-flipped" role="button">
+            <div class="card__inner">
+              <div class="card__face card__face--front"></div>
+              <div class="card__face card__face--back"><i class="fas fa-heart"></i></div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Modal fin de partie -->
+    <!-- Ajouter la classe "is-open" sur .modal pour afficher -->
+    <!-- Ajouter "modal--victory" ou "modal--wasted" pour le style -->
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+      <div class="modal__backdrop"></div>
+
+      <div class="modal__panel">
+        <div class="modal__fx" aria-hidden="true"></div>
+
+        <h2 class="modal__title" id="modalTitle"></h2>
+        <p class="modal__desc" id="modalDesc">
+          Toutes les paires ont été trouvées.
+        </p>
+
+        <div class="modal__stats">
+          <div class="stat">
+            <span class="stat__k">Temps</span>
+            <span class="stat__v modal__time">01:12</span>
+          </div>
+          <div class="stat">
+            <span class="stat__k">Coups</span>
+            <span class="stat__v modal__moves">0</span>
+          </div>
+          <div class="stat">
+            <span class="stat__k">Vies</span>
+            <span class="stat__v modal__lives"></span>
+          </div>
+        </div>
+
+        <!--<div class="modal__actions">
+          <button class="btn btn-ghost" type="button">Rejouer</button>
+          <button class="btn btn-primary" type="button">Reshuffle</button>
+        </div>-->
+
+        <button class="modal__close" type="button" aria-label="Fermer">✕</button>
+      </div>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
