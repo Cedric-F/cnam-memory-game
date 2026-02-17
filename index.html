@@ -56,98 +56,98 @@
       </header>
       
       <main class="board-wrap">
-        <section class="board" aria-label="Grille de cartes">
-          <div class="card is-flipped" role="button">
+        <section id="board" class="board" aria-label="Grille de cartes">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-moon"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-cloud"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-bolt"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-sun"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-star"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-leaf"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-leaf"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-moon"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-star"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-cloud"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-snowflake"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-snowflake"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-heart"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-sun"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-bolt"></i></div>
             </div>
           </div>
-          <div class="card is-flipped" role="button">
+          <div class="card" role="button">
             <div class="card__inner">
               <div class="card__face card__face--front"></div>
               <div class="card__face card__face--back"><i class="fas fa-heart"></i></div>
@@ -159,8 +159,8 @@
 
     <!-- Modal fin de partie -->
     <!-- Ajouter la classe "is-open" sur .modal pour afficher -->
-    <!-- Ajouter "modal--victory" ou "modal--wasted" pour le style -->
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+    <!-- Ajouter "modal--victory" ou "modal--lose" pour le style -->
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
       <div class="modal__backdrop"></div>
 
       <div class="modal__panel">
@@ -194,7 +194,7 @@
         <button class="modal__close" type="button" aria-label="Fermer">✕</button>
       </div>
     </div>
-    
+
     <script src="script.js"></script>
   </body>
 </html>
