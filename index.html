@@ -29,7 +29,7 @@
 
         <div class="topbar__center">
           <div class="chip" aria-label="Timer">
-            <span class="chip__label">Temps</span>
+            <span class="chip__label">Timer</span>
             <span class="chip__value" id="timer">00:00</span>
           </div>
 
@@ -44,8 +44,9 @@
           <label class="field">
             <span class="field__label">Mode</span>
             <select class="select" id="mode">
-              <option value="easy">Simple</option>
-              <option value="medium">Pas simple</option>
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
             </select>
           </label>
           <label class="field">
@@ -57,102 +58,6 @@
       
       <main class="board-wrap">
         <section id="board" class="board" aria-label="Grille de cartes">
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-moon"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-cloud"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-bolt"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-sun"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-star"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-leaf"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-leaf"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-moon"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-star"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-cloud"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-snowflake"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-snowflake"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-heart"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-sun"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-bolt"></i></div>
-            </div>
-          </div>
-          <div class="card" role="button">
-            <div class="card__inner">
-              <div class="card__face card__face--front"></div>
-              <div class="card__face card__face--back"><i class="fas fa-heart"></i></div>
-            </div>
-          </div>
         </section>
       </main>
     </div>
@@ -174,11 +79,11 @@
         <div class="modal__stats">
           <div class="stat">
             <span class="stat__k">Temps</span>
-            <span class="stat__v modal__time">01:12</span>
+            <span class="stat__v modal__time"></span>
           </div>
           <div class="stat">
             <span class="stat__k">Coups</span>
-            <span class="stat__v modal__moves">0</span>
+            <span class="stat__v modal__moves"></span>
           </div>
           <div class="stat">
             <span class="stat__k">Vies</span>

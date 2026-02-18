@@ -237,7 +237,11 @@ body{
     #ffffff;
 }
 .card__face--front::after{
-  content: "";
+  content: "?";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4em;
   width: 70%;
   height: 70%;
   border-radius: 16px;
